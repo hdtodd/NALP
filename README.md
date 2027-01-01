@@ -30,7 +30,7 @@ This function, `NALP`, uses the explicit formula from Wikipedia to compute an in
 <br>
 where only terms with $(l-k)$ even are included (non-zero).<br> <br>
 $\binom{\alpha}{k}$  is the generalized binomial coefficient, where $\alpha$ may be any real number:
-$\binom{\alpha}{k} = \frac{\alpha^k}{k}= \frac{\alpha(\alpha-1)(\alpha-2)...(\alpha-k+1)}{k!}$
+$\binom{\alpha}{k} = \frac{\alpha^k}{k!}= \frac{\alpha(\alpha-1)(\alpha-2)...(\alpha-k+1)}{k!}$
 <br>
 <br>
 $N_\ell^m$ is the normalization factor for $P_\ell^m$, $N_\ell^m = \sqrt{\frac{(2\ell+1)(\ell-m)!}{2(\ell+m)!}}$
