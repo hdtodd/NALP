@@ -40,7 +40,7 @@ so that $\int_{-1}^1 P_k^m(x) P_\ell^m(x) dx = \delta_{k,\ell}$.
 
 ## Testing
 
-This repository includes a testing program, `TestNALP`, and a `Makefile` to compile and link that testing program with `NALP` and `bldtabs` to validate `NALP`.  The testing program compares the results from the `NALP` function with the results from explicit formulas for $P_4^m(\theta)$ for several values of $\theta$ to verify that the `NALP` results match the explicit values.  (The explicit formulas are from A&S, reference below.)
+This repository includes a testing program, `TestNALP`, and a `Makefile` to compile and link that testing program with `NALP` to validate `NALP`.  The testing program compares the results from the `NALP` function with the results from explicit formulas for $P_4^m(\theta)$ for several values of $\theta$ to verify that the `NALP` results match the explicit values.  (The explicit formulas are from A&S, reference below.)
 
 To compile and test `NALP`, simply
 
