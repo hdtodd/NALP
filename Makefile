@@ -5,7 +5,7 @@ SYS := $(shell gcc -dumpmachine)
 
 PROJ = TestNALP
 
-OBJS  = TestNALP.o NALP.o bldtabs.o
+OBJS  = TestNALP.o NALP.o
 
 FC = gfortran
 FFLAGS = -Wall -fdefault-real-8 
