@@ -4,7 +4,7 @@
 
 `NALP(theta,l,m)` computes and returns as a `real` the value of the *Normalized* Associated Legendre Polynomial of argument `theta`, degree `l`, and order `m`, where |`theta`| $\le$ 1.0 ; `l` $\ge$ 0 ; 0 $\le$ `m` $\le$ `l` .   See references A&S or Wikipedia, cited below, for details about Associated Legendre Polynomials.
 
-The values returned by `Norleg` are *normalized*, so that $\int_{-1}^{+1} P_\ell^m(\theta) P_k^m(\theta) d \theta = \delta_{\ell,k}$ .
+The values returned by `NALP` are *normalized*, so that $\int_{-1}^{+1} P_\ell^m(\theta) P_k^m(\theta) d \theta = \delta_{\ell,k}$ .
 
 ## Use
 
