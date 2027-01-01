@@ -34,7 +34,9 @@ $\binom{\alpha}{k}$  is the generalized binomial coefficient, where $\alpha$ may
 $\binom{\alpha}{k} = \frac{\alpha^k}{k!}= \frac{\alpha(\alpha-1)(\alpha-2)...(\alpha-k+1)}{k!}$
 <br>
 <br>
-$N_\ell^m$ is the normalization factor for $P_\ell^m$, <br>$N_\ell^m = \sqrt{\frac{(2\ell+1)(\ell-m)!}{2(\ell+m)!}}$ <br>
+$N_\ell^m$ is the normalization factor for $P_\ell^m$, <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+$N_\ell^m = \sqrt{\frac{(2\ell+1)(\ell-m)!}{2(\ell+m)!}}$ <br>
 so that $\int_{-1}^1 P_k^m(x) P_\ell^m(x) dx = \delta_{k,\ell}$.
 
 ## References
