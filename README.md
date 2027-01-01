@@ -30,7 +30,8 @@ This function, `NALP`, uses the explicit formula from Wikipedia to compute an in
 $P_\ell^m(\theta) = N_\ell^m(-1)^m 2^\ell (1-\theta^2)^{m/2} \sum_{k=m}^l \frac{k!}{(k-m)!} \theta^{k-m} \binom{l}{k} \binom{(l+k-1)/2}{l}$
 <br>
 where only terms with $(l-k)$ even are included (non-zero).<br> <br>
-$\binom{\alpha}{k}$  is the generalized binomial coefficient, where $\alpha$ may be any real number:
+$\binom{\alpha}{k}$  is the generalized binomial coefficient, where $\alpha$ may be any real number:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 $\binom{\alpha}{k} = \frac{\alpha^k}{k!}= \frac{\alpha(\alpha-1)(\alpha-2)...(\alpha-k+1)}{k!}$
 <br>
 <br>
