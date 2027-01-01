@@ -40,6 +40,17 @@ $N_\ell^m$ is the normalization factor for $P_\ell^m$, <br>
 $N_\ell^m = \sqrt{\frac{(2\ell+1)(\ell-m)!}{2(\ell+m)!}}$ <br>
 so that $\int_{-1}^1 P_k^m(x) P_\ell^m(x) dx = \delta_{k,\ell}$.
 
+## Testing
+
+This repository includes a testing program, `TestNALP`, and a `Makefile` to compile and link that testing program with `NALP` and `bldtabs` to validate `NALP`.  The testing program compares the results from the `NALP` function with the results from explicit formulas for $P_4^m(\theta)$ for several values of $\theta$ to verify that the `NALP` results match the explicit values.  (The explicit formulas are from A&S, reference below.)
+
+To compile and test `NALP`, simply
+
+```
+make
+./TestNALP
+```
+
 ## References
 
 1.  ("A&S") Abramowitz, Milton and Stegun, Irene Ann, eds., *Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables*, [June 1964; sixth printing November 1967]. Chapter 5. Applied Mathematics Series. Vol. 55 Washington D.C.; New York: United States Department of Commerce, National Bureau of Standards; Dover Publications.
