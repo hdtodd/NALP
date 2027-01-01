@@ -27,7 +27,7 @@ Computational methods, relations to other mathematical functions, and history of
 
 This function, `NALP`, uses the explicit formula from Wikipedia to compute an individual $P_\ell^m(\theta)$:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-$P_\ell^m(\theta) = N_\ell^m(-1)^m 2^\ell (1-\theta^2)^{m/2} \sum_{k=m}^l \frac{k!}{(k-m)!} \theta^{k-m} \binom{l}{k} \binom{(l+k-1)/2}{k}$
+$P_\ell^m(\theta) = N_\ell^m(-1)^m 2^\ell (1-\theta^2)^{m/2} \sum_{k=m}^l \frac{k!}{(k-m)!} \theta^{k-m} \binom{l}{k} \binom{(l+k-1)/2}{l}$
 <br>
 where only terms with $(l-k)$ even are included (non-zero).<br> <br>
 $\binom{\alpha}{k}$  is the generalized binomial coefficient, where $\alpha$ may be any real number:
