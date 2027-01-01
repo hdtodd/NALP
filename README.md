@@ -45,8 +45,9 @@ This repository includes a testing program, `TestNALP`, and a `Makefile` to comp
 To compile and test `NALP`, simply
 
 ```
-make
-./TestNALP
+%cd NALP
+%make
+%./TestNALP
 ```
 
 ## References
