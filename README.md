@@ -51,7 +51,6 @@ so that $\int_{-1}^1 P_k^m(x) P_\ell^m(x) dx = \delta_{k,\ell}$.
 
 | Version | Date       | Changes |
 |---------|------------|---------|
-| V2.0    | 2026.11.14 | Revised for FORTRAN 08 formatting and features; <br>constants defined for `default-real-8`; added testing and validation; <br>documented algorithm.  Developed, tested, and documented `NALP` to compute<br> individual polynomial values. |
 | V1.0    | 2026.11.14 | First version, developed to test TabNALP |
 
 ## Author
