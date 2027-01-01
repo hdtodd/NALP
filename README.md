@@ -12,8 +12,6 @@ The values returned by `NALP` are *normalized*, so that $\int_{-1}^{+1} P_\ell^m
 real NALP, theta, plm
 integer l, m
 ...
-call bldtabs   ! call just once
-...
 plm = NALP(theta,l,m)
 ```
 where `l>=0`, `0<=m<=l`, and `|theta|<=1.0`.
