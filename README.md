@@ -19,7 +19,7 @@ plm = NALP(theta,l,m)
 where `l>=0`, `0<=m<=l`, and `|theta|<=1.0`.
 
 
-`NALP` computes the value of just one function per invocation.  If you need a table of Associated Legendre Polynomials of various `l` and `m` values for a particular value of `theta`, use `TabNALP` instead. 
+`NALP` computes just one functional value per invocation.  If you need a table of Associated Legendre Polynomials of various `l` and `m` values for a particular value of `theta`, use `TabNALP` instead. 
 
 ## Algorithm
 
