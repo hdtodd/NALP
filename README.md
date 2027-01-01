@@ -2,7 +2,7 @@
 
 ## Description
 
-`NALP(theta,l,m)` computes and returns as a `real` the value of the *Normalized* Associated Legendre Polynomial of argument `theta`, degree `l`, and order `m`, where |`theta`| $\le$ 1.0; `l` $\ge$ 0; 0 $\le$ `m` $\le$ `l`.   See references A&S or Wikipedia, cited below, for details about Associated Legendre Polynomials.
+`NALP(theta,l,m)` computes and returns as a `real` the value of the *Normalized* Associated Legendre Polynomial of argument `theta`, degree `l`, and order `m`, where |`theta`| $\le$ 1.0 ; `l` $\ge$ 0 ; 0 $\le$ `m` $\le$ `l` .   See references A&S or Wikipedia, cited below, for details about Associated Legendre Polynomials.
 
 ## Use
 
