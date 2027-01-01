@@ -1,0 +1,52 @@
+# FORTRAN 08 Function to Compute Normalized Associated Legendre Polynomials
+
+## Description
+
+`NALP(theta,l,m)` computes and returns as a `real` value the value of the *normalized* Associated Legendre Polynomial of argument `theta`, degree `l`, and order `m`, where $\left|theta\right| \le 1.0; \left|m\right| \ge 0; 0 \le m \le l$.   See references A&S or Wikipedia, cited below, for details about Associated Legendre Polynomials.
+
+## Use
+
+```
+real NALP, theta, plm
+integer l, m
+...
+call bldtabs   ! call just once
+...
+plm = NALP(theta,l,m)
+```
+where `l>=0`, `0<=m<=l`, and `|theta|<=1.0`.
+
+
+`NALP` computes the value of just one function per invocation.  If you need a table of Associated Legendre Polynomials of various `l` and `m` values for a particular value of `theta`, use `TabNALP` instead. 
+
+## Algorithm
+
+Computational methods, relations to other mathematical functions, and history of Legendre Polynomials are given in A&S, referenced below.  
+
+This function, `NALP`, uses the explicit formula from Wikipedia to compute an individual $P_\ell^m(x)$:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$P_\ell^m(x) = N_\ell^m(-1)^m 2^\ell (1-x^2)^{m/2} \sum_{k=m}^l \frac{k!}{(k-m)!} x^{k-m} \binom{l}{k} \binom{(l+k-1)/2}{k}$
+<br>
+where only terms with $(l-k)$ even are included (non-zero).<br> <br>
+$\binom{\alpha}{k}$  is the generalized binomial coefficient, where $\alpha$ may be any real number:
+$\binom{\alpha}{k} = \frac{\alpha^k}{k}= \frac{\alpha(\alpha-1)(\alpha-2)...(\alpha-k+1)}{k!}$
+<br>
+<br>
+$N_\ell^m$ is the normalization factor for $P_\ell^m$, $N_\ell^m = \sqrt{\frac{2\ell+1)(\ell-m)!}{2(\ell+m)!}}$
+so that $\int_{-1}^1 P_k^m(x) P_\ell^m(x) dx = \delta_{k,\ell}$.
+
+## References
+
+1.  ("A&S") Abramowitz, Milton and Stegun, Irene Ann, eds., *Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables*, [June 1964; sixth printing November 1967]. Chapter 5. Applied Mathematics Series. Vol. 55 Washington D.C.; New York: United States Department of Commerce, National Bureau of Standards; Dover Publications.
+2.  *Associated Legendre Polynomials*, [Wikipedia](https://en.wikipedia.org/wiki/Associated_Legendre_polynomials)
+3.  *Generalized Binomial Coefficients*, [Wikipedia](https://en.wikipedia.org/wiki/Binomial_coefficient#Generalization_and_connection_to_the_binomial_series)
+
+
+## Release History
+
+| Version | Date       | Changes |
+|---------|------------|---------|
+| V2.0    | 2026.11.14 | Revised for FORTRAN 08 formatting and features; <br>constants defined for `default-real-8`; added testing and validation; <br>documented algorithm.  Developed, tested, and documented `NALP` to compute<br> individual polynomial values. |
+| V1.0    | 2026.11.14 | First version, developed to test TabNALP |
+
+## Author
+Written by H. David Todd, hdtodd@gmail.com, 2026.11.14
